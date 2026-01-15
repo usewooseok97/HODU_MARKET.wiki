@@ -134,6 +134,8 @@ fixed : 버그 수정 및 로직 최적화
 
 etc : 문서 수정 및 기타 단순 작업
 
+branch : 팀원별 이름, 이니셜명으로 작업후 gitcheckout 및 git branch-d<삭제 브렌치이름> 작업진행
+
 🎨 코드 관리 및 스타일 규칙
 Encapsulation: 모든 컴포넌트는 loadStyles()를 호출하여 스타일을 독립적으로 관리합니다.
 
